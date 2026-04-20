@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://run-bunny.app/sitemap.xml
